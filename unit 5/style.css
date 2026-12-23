@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: lightgray;
+}
+
+header {
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+footer {
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        padding: 5px;
+    }
+}
